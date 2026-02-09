@@ -1,0 +1,43 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.ConcurrencyDemoContainer {
+  height: 100vh;
+  border: 1px solid black;
+}
+
+.Features {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.progressBarItem {
+  height: 15px;
+  width: 400px;
+  border: 2px solid black;
+  margin: 10px;
+  position: relative;
+}
+
+.progressBarContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.progressFill {
+  height: 100%;
+  background-color: rgb(197, 230, 197);
+}
+
+.progressText {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 12px;
+  color: black;
+}
